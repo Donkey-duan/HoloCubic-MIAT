@@ -1,0 +1,80 @@
+14:28:40 | ESP-ROM:esp32s3-20210327
+14:28:40 | Build:Mar 27 2021
+14:28:40 | rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
+14:28:40 | SPIWP:0xee
+14:28:40 | mode:DIO, clock div:1
+14:28:40 | load:0x3fce3808,len:0x4bc
+14:28:40 | load:0x403c9700,len:0xbd8
+14:28:40 | load:0x403cc700,len:0x2a0c
+14:28:40 | entry 0x403c98d0
+14:28:40 | E (218) esp_core_dump_flash: No core dump partition found!
+14:28:40 | E (218) esp_core_dump_flash: No core dump partition found!
+14:28:41 | 
+14:28:41 | #### MIAT HoloCubic reconstruction - Waveshare ESP32-S3-LCD-1.3 ####
+14:28:41 | chip=ESP32-S3 rev=0 cores=2 cpu=240 MHz flash=16384 KB psram=0 KB sketch=1110864 B heap_free=359896 B
+14:28:41 | build: G5 = software decoder VIRTUAL_TIME=0
+14:28:42 |    2.342 s  [HAL] QMI8658 who_am_i=0x05 ok
+14:28:42 |    2.343 s  [HAL] storage: embedded flash
+14:28:42 |    2.375 s  [U] this project's program on the cube, PSRAM free 0 B, free internal 337200 B, largest block 303092 B
+14:28:42 |    2.375 s  [U] ready
+14:28:42 |    2.713 s  [P] photo1.jpg 27.10 0
+14:28:42 |    2.739 s  [P] photo2.jpg 25.15 0
+14:28:42 |    2.770 s  [P] photo3.jpg 30.69 0
+14:28:42 |    2.795 s  [P] photo4.jpg 25.28 0
+14:28:42 |    2.821 s  [P] photo5.jpg 25.51 0
+14:28:42 |    2.846 s  [P] photo6.jpg 24.77 0
+14:28:42 |    2.874 s  [P] photo1.jpg 27.25 0
+14:28:42 |    2.900 s  [P] photo2.jpg 25.03 0
+14:28:42 |    2.931 s  [P] photo3.jpg 30.67 0
+14:28:42 |    2.957 s  [P] photo4.jpg 25.36 0
+14:28:42 |    2.983 s  [P] photo5.jpg 25.54 0
+14:28:42 |    3.008 s  [P] photo6.jpg 24.61 0
+14:28:42 |    3.035 s  [P] photo1.jpg 27.25 0
+14:28:42 |    3.061 s  [P] photo2.jpg 25.04 0
+14:28:43 |    3.092 s  [P] photo3.jpg 30.68 0
+14:28:43 |    3.118 s  [P] photo4.jpg 25.35 0
+14:28:43 |    3.144 s  [P] photo5.jpg 25.45 0
+14:28:43 |    3.169 s  [P] photo6.jpg 24.58 0
+14:28:43 |    3.197 s  [P] photo1.jpg 27.28 0
+14:28:43 |    3.222 s  [P] photo2.jpg 25.05 0
+14:28:43 |    3.253 s  [P] photo3.jpg 30.68 0
+14:28:43 |    3.279 s  [P] photo4.jpg 25.37 0
+14:28:43 |    3.305 s  [P] photo5.jpg 25.50 0
+14:28:43 |    3.330 s  [P] photo6.jpg 24.51 0
+14:28:43 |    3.357 s  [P] photo1.jpg 27.17 0
+14:28:43 |    3.383 s  [P] photo2.jpg 25.03 0
+14:28:43 |    3.414 s  [P] photo3.jpg 30.68 0
+14:28:43 |    3.440 s  [P] photo4.jpg 25.30 0
+14:28:43 |    3.466 s  [P] photo5.jpg 25.53 0
+14:28:43 |    3.491 s  [P] photo6.jpg 24.58 0
+14:28:43 |    3.518 s  [P] photo1.jpg 27.19 0
+14:28:43 |    3.544 s  [P] photo2.jpg 25.02 0
+14:28:43 |    3.575 s  [P] photo3.jpg 30.64 0
+14:28:43 |    3.601 s  [P] photo4.jpg 25.27 0
+14:28:43 |    3.627 s  [P] photo5.jpg 25.56 0
+14:28:43 |    3.652 s  [P] photo6.jpg 24.58 0
+14:28:43 |    3.679 s  [P] photo1.jpg 27.15 0
+14:28:43 |    3.705 s  [P] photo2.jpg 25.03 0
+14:28:43 |    3.736 s  [P] photo3.jpg 30.70 0
+14:28:43 |    3.762 s  [P] photo4.jpg 25.27 0
+14:28:43 |    3.788 s  [P] photo5.jpg 25.59 0
+14:28:43 |    3.813 s  [P] photo6.jpg 24.66 0
+14:28:43 |    3.840 s  [P] photo1.jpg 27.10 0
+14:28:43 |    3.866 s  [P] photo2.jpg 25.12 0
+14:28:43 |    3.897 s  [P] photo3.jpg 30.71 0
+14:28:43 |    3.923 s  [P] photo4.jpg 25.28 0
+14:28:43 |    3.949 s  [P] photo5.jpg 25.51 0
+14:28:43 |    3.974 s  [P] photo6.jpg 24.65 0
+14:28:43 |    4.001 s  [P] photo1.jpg 27.03 0
+14:28:43 |    4.027 s  [P] photo2.jpg 25.14 0
+14:28:43 |    4.058 s  [P] photo3.jpg 30.71 0
+14:28:43 |    4.084 s  [P] photo4.jpg 25.27 0
+14:28:44 |    4.110 s  [P] photo5.jpg 25.56 0
+14:28:44 |    4.135 s  [P] photo6.jpg 24.66 0
+14:28:44 |    4.162 s  [P] photo1.jpg 27.11 0
+14:28:44 |    4.188 s  [P] photo2.jpg 25.10 0
+14:28:44 |    4.219 s  [P] photo3.jpg 30.68 0
+14:28:44 |    4.245 s  [P] photo4.jpg 25.27 0
+14:28:44 |    4.271 s  [P] photo5.jpg 25.50 0
+14:28:44 |    4.296 s  [P] photo6.jpg 24.68 0
+14:28:44 |    4.296 s  [P] done, free internal 352376 B, largest block 319476 B

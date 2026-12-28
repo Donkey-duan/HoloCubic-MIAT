@@ -1,0 +1,476 @@
+{
+ "session": "efd22e10-c7a4-487c-8b51-6b0ae91b4606.jsonl",
+ "window_utc": [
+  "2026-12-14T06:31:00Z",
+  "2026-12-14T14:40:00Z"
+ ],
+ "active_total_h": 5.64,
+ "low_h": 1.35,
+ "high_h": 3.48,
+ "mid_h": 2.41,
+ "human_messages": 35,
+ "calls": {
+  "base": 202,
+  "report": 46,
+  "gift": 210,
+  "research": 25,
+  "other": 170
+ },
+ "segments": [
+  {
+   "start": "12-14T06:31Z",
+   "active_s": 0.9,
+   "calls": {
+    "base": 2,
+    "report": 2,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.5,
+   "high_s": 0.9
+  },
+  {
+   "start": "12-14T06:32Z",
+   "active_s": 7.2,
+   "calls": {
+    "base": 20,
+    "report": 0,
+    "gift": 2,
+    "research": 1,
+    "other": 4
+   },
+   "low_s": 5.3,
+   "high_s": 6.4
+  },
+  {
+   "start": "12-14T06:39Z",
+   "active_s": 0.1,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.1
+  },
+  {
+   "start": "12-14T06:39Z",
+   "active_s": 0.2,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.2
+  },
+  {
+   "start": "12-14T06:40Z",
+   "active_s": 0.2,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 2
+   },
+   "low_s": 0.0,
+   "high_s": 0.2
+  },
+  {
+   "start": "12-14T06:40Z",
+   "active_s": 1.5,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 1.5
+  },
+  {
+   "start": "12-14T06:41Z",
+   "active_s": 15.6,
+   "calls": {
+    "base": 21,
+    "report": 0,
+    "gift": 2,
+    "research": 0,
+    "other": 5
+   },
+   "low_s": 11.7,
+   "high_s": 14.4
+  },
+  {
+   "start": "12-14T06:57Z",
+   "active_s": 31.3,
+   "calls": {
+    "base": 64,
+    "report": 0,
+    "gift": 2,
+    "research": 5,
+    "other": 14
+   },
+   "low_s": 23.6,
+   "high_s": 28.8
+  },
+  {
+   "start": "12-14T07:28Z",
+   "active_s": 24.3,
+   "calls": {
+    "base": 30,
+    "report": 20,
+    "gift": 1,
+    "research": 0,
+    "other": 33
+   },
+   "low_s": 8.7,
+   "high_s": 24.0
+  },
+  {
+   "start": "12-14T07:53Z",
+   "active_s": 8.9,
+   "calls": {
+    "base": 5,
+    "report": 3,
+    "gift": 0,
+    "research": 0,
+    "other": 4
+   },
+   "low_s": 3.7,
+   "high_s": 8.9
+  },
+  {
+   "start": "12-14T08:19Z",
+   "active_s": 29.9,
+   "calls": {
+    "base": 15,
+    "report": 9,
+    "gift": 0,
+    "research": 0,
+    "other": 23
+   },
+   "low_s": 9.6,
+   "high_s": 29.9
+  },
+  {
+   "start": "12-14T09:10Z",
+   "active_s": 11.3,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 6,
+    "other": 1
+   },
+   "low_s": 0.0,
+   "high_s": 1.6
+  },
+  {
+   "start": "12-14T09:21Z",
+   "active_s": 9.8,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 1,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.0
+  },
+  {
+   "start": "12-14T10:01Z",
+   "active_s": 20.6,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 1,
+    "other": 1
+   },
+   "low_s": 0.0,
+   "high_s": 10.3
+  },
+  {
+   "start": "12-14T10:22Z",
+   "active_s": 20.5,
+   "calls": {
+    "base": 1,
+    "report": 0,
+    "gift": 1,
+    "research": 5,
+    "other": 0
+   },
+   "low_s": 2.9,
+   "high_s": 2.9
+  },
+  {
+   "start": "12-14T10:42Z",
+   "active_s": 6.2,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 6.2
+  },
+  {
+   "start": "12-14T10:48Z",
+   "active_s": 5.1,
+   "calls": {
+    "base": 11,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 3
+   },
+   "low_s": 4.0,
+   "high_s": 5.1
+  },
+  {
+   "start": "12-14T10:54Z",
+   "active_s": 2.1,
+   "calls": {
+    "base": 2,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 1
+   },
+   "low_s": 1.4,
+   "high_s": 2.1
+  },
+  {
+   "start": "12-14T10:56Z",
+   "active_s": 3.3,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 2
+   },
+   "low_s": 0.0,
+   "high_s": 3.3
+  },
+  {
+   "start": "12-14T10:59Z",
+   "active_s": 2.2,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 1
+   },
+   "low_s": 0.0,
+   "high_s": 2.2
+  },
+  {
+   "start": "12-14T11:01Z",
+   "active_s": 25.0,
+   "calls": {
+    "base": 10,
+    "report": 0,
+    "gift": 31,
+    "research": 0,
+    "other": 24
+   },
+   "low_s": 3.8,
+   "high_s": 13.1
+  },
+  {
+   "start": "12-14T11:26Z",
+   "active_s": 23.6,
+   "calls": {
+    "base": 11,
+    "report": 1,
+    "gift": 59,
+    "research": 0,
+    "other": 20
+   },
+   "low_s": 2.9,
+   "high_s": 8.3
+  },
+  {
+   "start": "12-14T12:19Z",
+   "active_s": 10.2,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 10.2
+  },
+  {
+   "start": "12-14T12:29Z",
+   "active_s": 6.6,
+   "calls": {
+    "base": 1,
+    "report": 0,
+    "gift": 15,
+    "research": 3,
+    "other": 4
+   },
+   "low_s": 0.3,
+   "high_s": 1.4
+  },
+  {
+   "start": "12-14T12:35Z",
+   "active_s": 5.0,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 2,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.0
+  },
+  {
+   "start": "12-14T12:40Z",
+   "active_s": 0.6,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.6
+  },
+  {
+   "start": "12-14T12:41Z",
+   "active_s": 2.7,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 7,
+    "research": 0,
+    "other": 2
+   },
+   "low_s": 0.0,
+   "high_s": 0.6
+  },
+  {
+   "start": "12-14T12:44Z",
+   "active_s": 6.7,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 6,
+    "research": 1,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.0
+  },
+  {
+   "start": "12-14T12:50Z",
+   "active_s": 5.8,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 5.8
+  },
+  {
+   "start": "12-14T12:56Z",
+   "active_s": 7.5,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 21,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.0
+  },
+  {
+   "start": "12-14T13:04Z",
+   "active_s": 1.7,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 2,
+    "research": 0,
+    "other": 0
+   },
+   "low_s": 0.0,
+   "high_s": 0.0
+  },
+  {
+   "start": "12-14T13:05Z",
+   "active_s": 8.9,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 5,
+    "research": 0,
+    "other": 2
+   },
+   "low_s": 0.0,
+   "high_s": 2.5
+  },
+  {
+   "start": "12-14T13:14Z",
+   "active_s": 17.5,
+   "calls": {
+    "base": 5,
+    "report": 4,
+    "gift": 44,
+    "research": 0,
+    "other": 10
+   },
+   "low_s": 1.4,
+   "high_s": 5.3
+  },
+  {
+   "start": "12-14T13:32Z",
+   "active_s": 4.3,
+   "calls": {
+    "base": 0,
+    "report": 0,
+    "gift": 0,
+    "research": 0,
+    "other": 1
+   },
+   "low_s": 0.0,
+   "high_s": 4.3
+  },
+  {
+   "start": "12-14T14:29Z",
+   "active_s": 10.7,
+   "calls": {
+    "base": 4,
+    "report": 7,
+    "gift": 12,
+    "research": 0,
+    "other": 13
+   },
+   "low_s": 1.2,
+   "high_s": 7.1
+  }
+ ]
+}

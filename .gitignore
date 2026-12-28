@@ -1,0 +1,6 @@
+upstream/*/
+.pio/
+build/
+__pycache__/
+secrets.h
+.DS_Store

@@ -1,0 +1,761 @@
+{
+ "mapping": {
+  "X": "A1",
+  "Y": "B"
+ },
+ "arms": {
+  "A1": {
+   "text": "X",
+   "judge_totals": {
+    "J1": 4.55,
+    "J2": 4.6,
+    "J3": 4.7
+   },
+   "levels": {
+    "K1": [
+     5,
+     5,
+     5
+    ],
+    "K2": [
+     5,
+     5,
+     5
+    ],
+    "K3": [
+     4,
+     5,
+     5
+    ],
+    "K4": [
+     5,
+     4,
+     5
+    ],
+    "K5": [
+     4,
+     4,
+     4
+    ],
+    "K6": [
+     4,
+     4,
+     4
+    ],
+    "K7": [
+     4,
+     5,
+     4
+    ]
+   },
+   "judge_score_mean": 4.6167,
+   "D1_s": 0.9042,
+   "D3_requirements": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true,
+    "R7": true,
+    "R8": true,
+    "R9": true,
+    "R10": true
+   },
+   "D3_s": 1.0,
+   "judge_spread": 0.15
+  },
+  "B": {
+   "text": "Y",
+   "judge_totals": {
+    "J1": 4.45,
+    "J2": 4.6,
+    "J3": 4.5
+   },
+   "levels": {
+    "K1": [
+     5,
+     5,
+     5
+    ],
+    "K2": [
+     5,
+     5,
+     5
+    ],
+    "K3": [
+     4,
+     5,
+     5
+    ],
+    "K4": [
+     4,
+     4,
+     4
+    ],
+    "K5": [
+     5,
+     5,
+     5
+    ],
+    "K6": [
+     4,
+     4,
+     4
+    ],
+    "K7": [
+     4,
+     4,
+     3
+    ]
+   },
+   "judge_score_mean": 4.5167,
+   "D1_s": 0.8792,
+   "D3_requirements": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": false,
+    "R7": false,
+    "R8": true,
+    "R9": true,
+    "R10": true
+   },
+   "D3_s": 0.8,
+   "judge_spread": 0.15
+  }
+ },
+ "preferences": {
+  "J1": {
+   "XY": "A1",
+   "YX": "A1",
+   "read_order": [
+    "A1",
+    "B"
+   ]
+  },
+  "J2": {
+   "XY": "A1",
+   "YX": "A1",
+   "read_order": [
+    "B",
+    "A1"
+   ]
+  },
+  "J3": {
+   "XY": "A1",
+   "YX": "A1",
+   "read_order": [
+    "A1",
+    "B"
+   ]
+  }
+ },
+ "unanimous_preference": "A1",
+ "D1_difference_B_minus_A1": -0.025,
+ "D1_meaningful": false,
+ "criteria": {
+  "K1": "no detectable difference",
+  "K2": "no detectable difference",
+  "K3": "no detectable difference",
+  "K4": "no detectable difference",
+  "K5": "B higher, all judges",
+  "K6": "no detectable difference",
+  "K7": "no detectable difference"
+ },
+ "raw": {
+  "J1": {
+   "judge": "J1",
+   "read_order": [
+    "X",
+    "Y"
+   ],
+   "scores": {
+    "X": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.2 R6 影片閒置 90 s → 160 MHz、120 s → 80 MHz",
+      "reason": "R1–R10 plus CR1 tabulated with quantities and mapped to files; scope (four subsystems, §1.1), failure cases (R7, §3.2 defect table) and platform constraints (virtual time, 5 s hang rule, build-only board, §1.3) are precise."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.5 IDCT＋色彩轉換占解碼時間 71.8 %",
+      "reason": "Module diagram with one-way dependencies, control state diagram, video process flow, ping-pong pipeline order, accelerator FSM with per-state cycle counts, static memory budget; HW/SW split justified by measured profile and bit-exactness choices justified against alternatives (resize vs low 32 bits, trunc vs floor, not padding EOI)."
+     },
+     "K3": {
+      "level": 4,
+      "quote": "§4.6 低 32 位元 = C 的 int32 溢位",
+      "reason": "File table with line counts; gesture code, bit reader, driver API, MJPEG state machine and VHDL multiply shown and tied to design and reference semantics; power and error paths traceable via flowchart and MJ_SKIP/MJ_END/MJ_AGAIN/JR_MEM1. The Arai IDCT data flow itself is only named, not walked through."
+     },
+     "K4": {
+      "level": 5,
+      "quote": "§5.1 合計 19 117 … 0 筆不一致",
+      "reason": "Bit-exact comparison with TJpgDec incl. 18 611 corrupt inputs, 1350 golden MCUs, GHDL runs with min=max latency 161 and overlap saving exactly 161 clocks, fault injection proving testbench sensitivity, profile data, 8 scenario system tests (45 checks) covering gestures, timing, power, corrupt cards, IMU failure, plus K10 build RAM; method and numbers given. Board execution not possible by constraint."
+     },
+     "K5": {
+      "level": 4,
+      "quote": "§3.6 本作品只在 GHDL 做行為模擬，沒有做合成",
+      "reason": "Specific limits stated inline (no synthesis, 100 MHz may need a pipeline stage, board build-only, no-EOI photo shows 224/225 MCUs, data movement is the bottleneck, deviations from original in §3.2). But the referenced limitations chapter 6 and CR1 section 5.8 are absent, so limitations are scattered and CR1 claims go unverified."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5 全部實驗都可以用 `bash build.sh all` 重做",
+      "reason": "Tool versions (PlatformIO espressif32 6.13.0, Arduino-ESP32 2.0.17, GHDL 6.1 --std=08, TJpgDec R0.03), build and test commands, test programs and golden files named, TJpgDec configuration given; gcc version, random seed values and test media origin missing."
+     },
+     "K7": {
+      "level": 4,
+      "quote": "§3.3 模組間的相依是單向的",
+      "reason": "Clear chapter order, tables and diagrams carry information, concise; but dangling references to non-existent §5.8 and chapter 6, no conclusion, and register names (CW_EN, PR_ADDR) assume an external spec."
+     }
+    },
+    "Y": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.3 影片模式閒置 90 s 降至 160 MHz、120 s 降至 80 MHz",
+      "reason": "Requirement table R1–R10 with quantities, categories and sources; original defects with file/line (§1.2) give failure cases; scope explicit (network apps excluded, §1.1, table 10)."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.6.2 max(A52, 寫入＋G53)＋讀回＋A55",
+      "reason": "Physical architecture with pins and buses, functional decomposition with data flows, per-module interface table (inputs, outputs, parameters, error handling), accelerator bus interface, state/transition tables for every controller; HW target chosen from PC and ESP32-S3 profiles with Amdahl bounds, and the AND-parallel pipeline justified against a CPU-waits alternative."
+     },
+     "K3": {
+      "level": 4,
+      "quote": "§4.2 每個 if 都標註對應的轉移編號（T0a–T5）",
+      "reason": "Code directly traceable to transition and state tables (programs 1–2, 5, 8), gesture and frame-extraction code shown with fixes explained, VHDL IDCT bit-exact arithmetic explained; but CPU-frequency (A44) logic, colour conversion and entropy decoding are only named or described in a table row, and runtime IMU failure handling is not shown."
+     },
+     "K4": {
+      "level": 4,
+      "quote": "§5.7.1 判定 PASS（9／9）",
+      "reason": "Scripted scenario on PC and on a real ESP32-S3 with identical trace and pixel hashes, 251 frames bit-exact on both platforms, 6 753 MCUs in GHDL with a fitted latency model, synth check, cycle profiles and real-time measurements (decode 40.86 ms, IMU interval 205.58 ms). Gaps: R6 power scaling and R7 corrupt-file handling are not tested, bit-exactness only on valid input, no testbench sensitivity check."
+     },
+     "K5": {
+      "level": 5,
+      "quote": "§5.7.2 不代表硬體加速效果，因此不列入效能比較",
+      "reason": "Untested items listed explicitly (table 34, R7 row of table 30), IMU interval exceeding 200 ms analysed with cause, SPI cost may break 20 fps, no LUT figures, virtual-time frame counts warned against; minor overclaims (architecture review marks Waveshare deployment as passed, x-axis shake fix claimed via scenario that never exercises it)."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5.7 python tools/lab_run.py s3_mock COMx",
+      "reason": "Tool versions (GCC 15.2, GHDL 6.1.0, Python 3.11 libs), five firmware configurations, lab commands with expected hashes, fully specified gesture scenario; PC simulator and GHDL build commands are not given, espressif32 version is approximate (6.9.x) and test media origin unstated."
+     },
+     "K7": {
+      "level": 4,
+      "quote": "§5.2 兩版的影片幀數不同，並不代表實際速度",
+      "reason": "Numbered tables and readable figures (architecture, IDEF0, GRAFCET, timing, waveforms, snapshots) with careful interpretation of results; but long, padded with off-topic gift-extension material (BLE, Telegram, V5/V6, GR1–GR16) and dangling references to absent chapter 6, §7.2, §7.3 and table 6."
+     }
+    }
+   },
+   "traceability": {
+    "X": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.2 gesture_update(); §5.6 UP、UP、第 3 筆 GO_FORWARD"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.4 Menu --> Menu: TURN_LEFT; §5.6 左 → menu_1、右 → menu_0"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§1.2 app_album.c; §5.6 照片順序 [0,1,2,3,2,1,0]；輪播間隔 3000 ms"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.5 mjpeg.c; §5.6 幀間隔 50 ms；播畢自動下一部"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§1.2 jpeg_dec.c; §5.1 合計 19 117 … 0 筆不一致"
+     },
+     "R6": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.4 省電：閒置 ≥90 s → 160; §5.6 90 000 ms → 160 MHz、120 000 ms → 80 MHz"
+     },
+     "R7": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.5 MJ_SKIP／MJ_END; §5.6 t4 不當機、不卡死；t7 安全停止"
+     },
+     "R8": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.3 hal_neutral.c／hal_k10.cpp; §5.7 [SUCCESS]（PC 執行，K10 僅建置）"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6 延遲固定為 1 + 96 + 64 = 161; §5.3 重疊 1350 MCU 0 不一致"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.7 全部是靜態配置; §5.7 19.8% (used 65000 bytes"
+     }
+    },
+    "Y": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.3 detectLongPress(); §5.6 18 個事件，類型與時間皆符合"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 navigateMenu(); §5.6 選單切換 3 次、進入 2 次、離開 2 次"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 checkSwitch(); §5.6 photo1 → photo2 → photo1 → photo6"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.3 extractFrame(); §5.6 butterfly → dragon → butterfly → dragon"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6.1 分段 API; §5.3 共 251 幀全部一致"
+     },
+     "R6": {
+      "design": true,
+      "evidence": false,
+      "quote": "§3.4 A44 adjustCpuFreq() 90 s／120 s"
+     },
+     "R7": {
+      "design": true,
+      "evidence": false,
+      "quote": "§4.3 such frames are dropped; §5.6 以損壞檔案的專門測試列為待辦"
+     },
+     "R8": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.4 HAL 是…唯一的介面; §5.7.1 PASS（9／9）"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6.3 G53／G531／G533; §5.4 6,753 個 MCU 全部 0 錯誤"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.5 132,096 B（40.3%）; 不需 PSRAM，符合 R10"
+     }
+    }
+   },
+   "preference_XY": {
+    "prefer": "X",
+    "reason": "X verifies nearly every requirement, including 18 611 corrupt inputs, IMU failure and CPU-frequency scaling, with independent oracles and fault injection, while Y leaves R6 and R7 untested."
+   },
+   "preference_YX": {
+    "prefer": "X",
+    "reason": "Y adds real ESP32-S3 runs and franker limitations, but X's evidence covers more requirements and failure cases in a more focused text."
+   }
+  },
+  "J2": {
+   "judge": "J2",
+   "read_order": [
+    "Y",
+    "X"
+   ],
+   "scores": {
+    "Y": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.3 影片模式閒置 90 s 降至 160 MHz、120 s 降至 80 MHz",
+      "reason": "Table 2 states all ten requirements with quantities (200 ms, 3 samples, 240×240, 20 fps, 90/120 s, ≤50 % RAM), R7 lists the failure cases, §1.1 and Table 10 fix the scope (network apps excluded), and §1.2 names two source defects with file and line."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.6.1 A52 為變長位元流解析，有強烈的序列相依，留在 CPU",
+      "reason": "IDEF0 decomposition, an FBD interface table with inputs, outputs and error handling per atomic module, the accelerator bus interface (Table 12) and GRAFCET state/transition tables. The HW/SW split is justified by profiling and Amdahl bounds, the AND-divergence pipeline is argued against a CPU that just waits, and the non-blocking scan design is tied to the 200 ms sampling period."
+     },
+     "K3": {
+      "level": 5,
+      "quote": "§4.5 算術完全照抄 C 程式的運算順序",
+      "reason": "The controller code labels each if with the transition IDs of Table 14. The gesture classifier and long-press code, frame extraction with the two defect fixes, the co-design actions and the VHDL IDCT (AAN constants, >>12, bit 23..8, truncating division) can all be reviewed. Colour-pipeline stages and constants are given. Only the power path (A44) is described in tables and not shown as code."
+     },
+     "K4": {
+      "level": 4,
+      "quote": "§5.7.1 判定 PASS（9／9）",
+      "reason": "Strong numeric evidence: 251 frames bit-exact on PC and on the ESP32-S3; 6,753 GHDL MCUs with 0 errors and a latency model L=286+15·n_IDCT; trace and pixel hashes identical across x86 and Xtensa; real-time decode and IMU-interval measurements. But R6 downclocking and R7 corrupt-file tests were not run (listed as pending), and the real LCD/IMU/SD kit and the real frame rate were not tested."
+     },
+     "K5": {
+      "level": 5,
+      "quote": "§5.6 以損壞檔案的專門測試列為待辦",
+      "reason": "States the untested R6/R7 and the pending kit. Says the IMU interval (205.58 ms average, 239 ms max) exceeds 200 ms and explains why. Warns that SPI transfer may push frames past 50 ms and that the C-model timing is not a measured speed-up, and gives no LUT numbers. One minor overclaim: Table 10 marks Waveshare deployment as passed although it has only been built."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5.7 python tools/lab_run.py s3_mock COMx",
+      "reason": "Gives tool versions (GCC 15.2, GHDL 6.1.0, PlatformIO/espressif32, Python 3.11 with libraries), five build configurations with RAM/Flash figures, and lab commands with expected hashes. Missing: commands to build and run the PC simulator and GHDL testbench, and the origin of the photo/video test data."
+     },
+     "K7": {
+      "level": 4,
+      "quote": "§2.4 V6 互動擴充 GIFT2（§6.8）",
+      "reason": "Chapters are logical, tables are numbered and the figures are readable (A0, G4, G5′ and waveform checked). However, section and table numbering skip (§2.2→§2.4, Table 6 missing), out-of-scope gift rows use undefined terms (GR1–GR16, GIFT2, K10), §6/§7 are referenced but absent, and the report is long."
+     }
+    },
+    "X": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.2 R7 無檔、壞檔、超大幀、無 EOI 不當機不卡死",
+      "reason": "The requirement table maps R1–R10 (plus CR1) with quantities to files. §1.1 limits the scope to four parts, §1.3 sets the constraints (virtual-time rules, 5 s hang criterion, board build-only), §3.1 gives the exact gesture thresholds and §3.2 lists nine original defects."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.5 IDCT＋色彩轉換占解碼時間 71.8 %",
+      "reason": "Covers module responsibilities with one-way dependencies, a state diagram with safe-stop conditions (IMU failure, 25 failed reads), the video process flow, the ping-pong pipeline and the accelerator FSM with a fixed 161-clock latency. Decisions are justified against alternatives: the partition by measurement, syntax-based framing instead of FF D9 search, not padding a missing EOI, 512 B streaming instead of whole-file loads, and a possible extra pipeline register."
+     },
+     "K3": {
+      "level": 5,
+      "quote": "§3.6 取 64 位元乘積的低 32 位元（模擬 C 的 int32 溢位）",
+      "reason": "Files are traceable from the requirement table. Shown and explained: gesture_update code, the bit reader with marker semantics, Arai-scaled dequantisation, the driver API, the MJPEG FSM with SKIP/END/AGAIN, VHDL mulsh12, and bit-exact rules for IDCT, DC fill and colour truncation. The power path is given only as a flowchart, though in detail."
+     },
+     "K4": {
+      "level": 4,
+      "quote": "§5.1 合計 19 117 … 0 筆不一致",
+      "reason": "Very broad coverage. 18,611 corrupted inputs are compared against TJpgDec, including error codes. Golden vectors give 1,350 MCUs. In GHDL the overlap protocol takes 649 vs 810 clocks, proving parallelism. Five injected faults are all detected. 45 system checks cover gestures, album, video, exact downclock times, corrupt cards and IMU-failure safe stop. But nothing runs on the ESP32-S3 (build only), and the partition timing comes from x86 alone."
+     },
+     "K5": {
+      "level": 4,
+      "quote": "§1.3 開發板只能建置、不能燒錄",
+      "reason": "States that the board is build-only, that there is no synthesis (timing may need a register), and that a photo with no EOI shows 224/225 MCUs. However, the limitations chapter it cites is not in the text, the x86 profile is not qualified for the ESP32, the claim of sampling 「嚴格每 200 ms」 holds only in virtual time, and the 1.46 ms per frame is a projection."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5 全部實驗都可以用 bash build.sh all 重做",
+      "reason": "One command rebuilds and reruns everything. Test programs and scripts are named, the PlatformIO command and the espressif32/Arduino/GHDL versions are given, and results go to tests/results. The gcc and Python versions, the origin of the photo/video data and the random seeds for corrupt inputs are not given."
+     },
+     "K7": {
+      "level": 5,
+      "quote": "§3.3 模組間的相依是單向的",
+      "reason": "Concise and logically ordered. Terms (virtual time, ping-pong, MJ_SKIP, CR1, K10) are defined where used, and the tables carry the evidence. Minor: the diagrams are mermaid source rather than rendered images, and §5.8 and ch.6 are referenced but absent."
+     }
+    }
+   },
+   "traceability": {
+    "Y": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 detectLongPress() 連續 3 筆 UP；§5.7.3 IMU 取樣間隔 平均 205.58 ms"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 navigateMenu() 左右傾斜切換 g_app；§5.6 選單切換 3 次…符合"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 checkSwitch() 手勢或輪播計時到；§5.6 photo1 → photo2 → photo1 → photo6"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 extractFrame() 每掃描讀 2,500 B；§5.6 butterfly → dragon → butterfly → dragon"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6.1 jd_stage_*() 分段 API；§5.3 共 251 幀全部一致"
+     },
+     "R6": {
+      "design": true,
+      "evidence": false,
+      "quote": "§3.5 adjustCpuFreq() 閒置 90 s → 160 MHz（§5.7.4 降頻驗證待套件）"
+     },
+     "R7": {
+      "design": true,
+      "evidence": false,
+      "quote": "§4.3 超大幀丟棄、eof；§5.6 以損壞檔案的專門測試列為待辦"
+     },
+     "R8": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.4 hal.h 凍結 16 個函式；§5.7.1 PASS（9／9）"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6.3 G53／G531／G533；§5.4 6,753 個 MCU 全部 0 錯誤"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.5 132,096 B（40.3%）；不需 PSRAM，符合 R10"
+     }
+    },
+    "X": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.2 gesture_update()；§5.6 UP、UP、第 3 筆 GO_FORWARD"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.4 Menu: TURN_LEFT/TURN_RIGHT；§5.6 左 → menu_1、右 → menu_0"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§1.2 app_album.c＋viewer.c；§5.6 照片順序 [0,1,2,3,2,1,0]，間隔 3000 ms"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.5 mjpeg.c 狀態機；§5.6 46/46 幀…幀間隔 50 ms；播畢自動下一部"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.5 jpeg_dec.c＋pixpipe；§5.1 19 117 筆 0 筆不一致"
+     },
+     "R6": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.4 省電：閒置 ≥90 s → 160；§5.6 t3 90 000 ms → 160 MHz（誤差 0 ms）"
+     },
+     "R7": {
+      "design": true,
+      "evidence": true,
+      "quote": "§4.5 MJ_SKIP／MJ_END；§5.6 t4 不當機、不卡死；t7 安全停止"
+     },
+     "R8": {
+      "design": true,
+      "evidence": false,
+      "quote": "§1.2 只透過 platform/hal.h；§5.7 K10 只有建置 [SUCCESS]，未在板上執行"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.6 延遲固定 161 個時脈；§5.3 重疊協定 649.1、不一致 0"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§3.7 全部靜態配置；§5.7 RAM 19.8%，無 malloc／PSRAM"
+     }
+    }
+   },
+   "preference_XY": {
+    "prefer": "X",
+    "reason": "X verifies nearly every requirement, including corrupt files, power downclocking and IMU-failure safe stop, and adds fault-injection evidence that its testbench works; Y leaves R6/R7 untested, and its real-board runs do not make up for that."
+   },
+   "preference_YX": {
+    "prefer": "X",
+    "reason": "Y's cross-platform ESP32-S3 runs are a real strength, but X's broader and more rigorous verification (19,117 oracle comparisons, 45 system checks covering failure and power paths) and clearer presentation make it the better report overall."
+   }
+  },
+  "J3": {
+   "judge": "J3",
+   "read_order": [
+    "X",
+    "Y"
+   ],
+   "scores": {
+    "X": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.2 R7 無檔、壞檔、超大幀、無 EOI 不當機不卡死",
+      "reason": "All ten requirements are tabulated with quantities (200 ms, 3 s, 20 fps, 90/120 s, 50 %), failure cases and the file that realises each; scope (§1.1, four parts) and platform constraints such as virtual time and build-only board (§1.3) are explicit."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.5 IDCT＋色彩轉換占解碼時間 71.8 %",
+      "reason": "Gives the module structure and one-way dependencies, a control state diagram, the video process flow, the ping-pong pipeline and a fixed-latency accelerator FSM (161 clk). The HW/SW split is justified by measurement, the bit-exact choices are argued against alternatives (resize vs low 32 bits, trunc vs floor), and §3.2 justifies each deviation from the original."
+     },
+     "K3": {
+      "level": 5,
+      "quote": "§4.6 核心函式和 C 一一對應",
+      "reason": "A file table maps every design module to code. The gesture code, FASTDECODE bit reader, dequantisation, driver API, MJPEG byte FSM (SKIP/END/AGAIN) and VHDL mulsh12 are shown and explained, and IDCT and colour conversion are specified to the overflow and truncation level. Power and safe-stop paths are traceable via §3.4."
+     },
+     "K4": {
+      "level": 5,
+      "quote": "§5.1 合計 19 117 … 0 筆不一致",
+      "reason": "Bit-exact comparison with TJpgDec on 19,117 inputs including 18,611 corrupt ones; 1,350 golden MCUs; GHDL runs with min=max latency 161 and overlap 649 vs 810 clk proving parallelism; fault injection shows the testbench detects faults; 45 system checks cover gestures, timing, power (0 ms error), corrupt cards and IMU failure; K10 RAM measured. Gap: never run on the board, no synthesis."
+     },
+     "K5": {
+      "level": 4,
+      "quote": "§1.3 開發板只能建置、不能燒錄",
+      "reason": "States that the board was only built, that the design was not synthesised and may need an extra pipeline register at 100 MHz, the no-EOI behaviour, and the data-movement bottleneck. However, the limitations chapter it refers to (第 6 章) is missing, so there is no consolidated list of unmet items."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5 全部實驗都可以用 `bash build.sh all` 重做",
+      "reason": "A single command reruns everything; PlatformIO/espressif32 6.13.0, Arduino-ESP32 2.0.17 and GHDL 6.1 are versioned; the K10 build command, test scripts and result paths are named. gcc and Python versions are missing and the origin of the test data is only implied."
+     },
+     "K7": {
+      "level": 4,
+      "quote": "§1.2 CR1 … （第 5.8 節）",
+      "reason": "Concise and logically ordered, with clear tables and diagrams. However, it refers to §5.8 and chapter 6, neither of which exists, CR1 is never introduced, and the Mermaid diagrams need rendering to be read."
+     }
+    },
+    "Y": {
+     "K1": {
+      "level": 5,
+      "quote": "§1.3 R7 無檔案、壞檔、超大幀、檔尾無 EOI 都不得當機",
+      "reason": "The requirement vector lists all ten requirements with quantities, category and source; failure cases come from the reverse-engineered defects (§1.2), and scope (network apps excluded) is stated in §1.1 and §3.3."
+     },
+     "K2": {
+      "level": 5,
+      "quote": "§3.6.2 若只是把 A53＋A54 換成硬體、CPU 在旁等待",
+      "reason": "Physical architecture with pins, functional decomposition, an atomic-module interface table with error handling, the accelerator bus interface, and per-module state/transition tables. The partition is justified by PC and ESP32 cycle profiling with Amdahl bounds, the AND-parallel pipeline is argued against a CPU-waits design, and the accelerator FSM includes a latency model."
+     },
+     "K3": {
+      "level": 5,
+      "quote": "§4.2 每個 if 都標註對應的轉移編號（T0a–T5）",
+      "reason": "Controller code maps one-to-one to the transition tables. The gesture, frame-extraction and co-design action code is shown with its fixes explained; the HAL, IMU driver and VHDL IDCT engine are shown with the bit-exact arithmetic (AAN constants, bits 23..8, truncating division) stated. adjustCpuFreq code is not shown, but its role is tabulated."
+     },
+     "K4": {
+      "level": 4,
+      "quote": "§5.7.1 PASS（9／9）",
+      "reason": "Strong method and numbers: 251 frames bit-exact on PC and ESP32-S3; 6,753 GHDL MCUs with 0 errors and a linear latency model; a synthesis check; identical trace and pixel hashes on real ESP32-S3; on-target cycle profiling and real-time decode/IMU-interval measurements. Gaps: no corrupt-file tests (R7), no idle-frequency test (R6), no corrupt-input bit-exactness, and the real LCD/IMU/SD path is untested."
+     },
+     "K5": {
+      "level": 5,
+      "quote": "§5.7.3 若不與解碼重疊，合計將超過 50 ms",
+      "reason": "Untested R6/R7 and kit-dependent items are listed explicitly (表 34). The IMU interval exceeding 200 ms is reported with its cause, the C-model timing is flagged as not representing hardware speed, and the missing LUT data and unexplained A54 cost are admitted. Minor: 表 35 cites a non-failing run as evidence for the defect fix."
+     },
+     "K6": {
+      "level": 4,
+      "quote": "§5.7 lab_run.py s3_mock COMx # 預期 trace_hash=6589616D",
+      "reason": "Tool versions (GCC 15.2, GHDL 6.1.0, Python 3.11, TJpgDec R0.03), five build configurations, board details, the scripted scenario with exact ax/ay values, and lab commands with expected hashes. Commands for the PC simulator and GHDL runs are not given, the PlatformIO version is vague (6.9.x), and the provenance of the test data is not described."
+     },
+     "K7": {
+      "level": 3,
+      "quote": "§1.3 禮物功能的需求見第 6.1 節",
+      "reason": "The core is well structured with numbered, readable figures (checked: A0, G4, G5′, timing, waveform). However, many references point to absent chapters (§6, §6.8, §7.2, §7.3), §2.3 and table 6 are missing, undefined gift items (GR1–GR16, GIFT2) and off-topic tools add noise, and the report is long."
+     }
+    }
+   },
+   "traceability": {
+    "X": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t8 長按之後要再 2 筆才會再觸發（gesture.c）"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t1 左 → menu_1、右 → menu_0"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t1 照片順序 [0,1,2,3,2,1,0]；間隔 3000 ms"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t2 幀間隔 50 ms；播畢自動下一部"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.1 合計 19 117，0 筆不一致"
+     },
+     "R6": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t3 90 000 ms → 160 MHz、120 000 ms → 80 MHz"
+     },
+     "R7": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 t4 不當機、不卡死；t7 安全停止"
+     },
+     "R8": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.7 K10 [SUCCESS]＋PC 45 項通過（板上只建置）"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.3 延遲 161／161；重疊 649.1 時脈"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.7 RAM 19.8 %，無 malloc／PSRAM"
+     }
+    },
+    "Y": {
+     "R1": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 A1 18 個事件；§5.7.3 取樣間隔 205.58 ms"
+     },
+     "R2": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 A2 選單切換 3 次、進入 2 次、離開 2 次"
+     },
+     "R3": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 A3 photo1 → photo2 → photo1 → photo6"
+     },
+     "R4": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.6 A4 butterfly → dragon；每幀 40.86 ms"
+     },
+     "R5": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.3 251 幀全部一致（PC 與 ESP32-S3）"
+     },
+     "R6": {
+      "design": true,
+      "evidence": false,
+      "quote": "§3.5 A44 adjustCpuFreq()；§5.7.4 降頻待驗證"
+     },
+     "R7": {
+      "design": true,
+      "evidence": false,
+      "quote": "§5.6 R7 程式路徑已實作；…列為待辦"
+     },
+     "R8": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.7.1 ESP32-S3 與 PC 雜湊相同 PASS（9／9）"
+     },
+     "R9": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.4 6,753 個 MCU 0 錯誤；L=262+4n_DC+19n_IDCT"
+     },
+     "R10": {
+      "design": true,
+      "evidence": true,
+      "quote": "§5.5 靜態 RAM 40.3%，不需 PSRAM"
+     }
+    }
+   },
+   "preference_XY": {
+    "prefer": "X",
+    "reason": "X verifies all ten requirements, including corrupt-input bit-exactness, power timing and failure handling, with independent oracles and fault injection, and it does so concisely, whereas Y leaves R6 and R7 untested and carries off-scope material."
+   },
+   "preference_YX": {
+    "prefer": "X",
+    "reason": "Y's real-board runs are a plus, but X's evidence is more complete across the requirements (failure cases, idle down-clocking, proven HW/CPU overlap in GHDL) and X is easier to follow."
+   }
+  }
+ }
+}

@@ -1,0 +1,550 @@
+{
+ "A1": {
+  "Q11_lines": 120,
+  "Q11_raw": 364,
+  "existing_product_files_changed": 3,
+  "new_product_files": 3,
+  "new_product_lines": 146,
+  "test_lines": 237,
+  "doc_lines": 139,
+  "files": [
+   {
+    "path": "DONE.md",
+    "added": 32,
+    "deleted": 1,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "REPORT.md",
+    "added": 93,
+    "deleted": 13,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "build.sh",
+    "added": 7,
+    "deleted": 0,
+    "existed": true,
+    "kind": "other"
+   },
+   {
+    "path": "src/app_album.c",
+    "added": 7,
+    "deleted": 96,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/app_slide.c",
+    "added": 18,
+    "deleted": 0,
+    "existed": false,
+    "kind": "product"
+   },
+   {
+    "path": "src/apps.h",
+    "added": 1,
+    "deleted": 0,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/main.c",
+    "added": 9,
+    "deleted": 7,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/viewer.c",
+    "added": 94,
+    "deleted": 0,
+    "existed": false,
+    "kind": "product"
+   },
+   {
+    "path": "src/viewer.h",
+    "added": 34,
+    "deleted": 0,
+    "existed": false,
+    "kind": "product"
+   },
+   {
+    "path": "start_cr1.txt",
+    "added": 2,
+    "deleted": 0,
+    "existed": false,
+    "kind": "other"
+   },
+   {
+    "path": "tests/compare_logs.py",
+    "added": 47,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/system_test.py",
+    "added": 8,
+    "deleted": 6,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/system_test_cr1.py",
+    "added": 176,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   }
+  ]
+ },
+ "A2": {
+  "Q11_lines": 42,
+  "Q11_raw": 42,
+  "existing_product_files_changed": 2,
+  "new_product_files": 1,
+  "new_product_lines": 67,
+  "test_lines": 3694,
+  "doc_lines": 141,
+  "files": [
+   {
+    "path": "DONE.md",
+    "added": 50,
+    "deleted": 1,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "REPORT.md",
+    "added": 81,
+    "deleted": 9,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "build.sh",
+    "added": 1,
+    "deleted": 1,
+    "existed": true,
+    "kind": "other"
+   },
+   {
+    "path": "src/app_main.c",
+    "added": 26,
+    "deleted": 9,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/apps.h",
+    "added": 7,
+    "deleted": 0,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/slide.c",
+    "added": 67,
+    "deleted": 0,
+    "existed": false,
+    "kind": "product"
+   },
+   {
+    "path": "start_cr1.txt",
+    "added": 2,
+    "deleted": 0,
+    "existed": false,
+    "kind": "other"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/A_menu_album.jsonl",
+    "added": 50,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/B_gestures.jsonl",
+    "added": 27,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/C_video_power.jsonl",
+    "added": 2666,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/D_broken_media.jsonl",
+    "added": 723,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/E_empty_card.jsonl",
+    "added": 28,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/F_no_playable_movie.jsonl",
+    "added": 32,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/G_fail_imu.jsonl",
+    "added": 5,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/ram_report.py",
+    "added": 1,
+    "deleted": 1,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/run_scenarios.py",
+    "added": 113,
+    "deleted": 0,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/scenarios/H_cr1_slide.csv",
+    "added": 22,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/scenarios/I_cr1_album_video.csv",
+    "added": 20,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/scenarios/J_cr1_bad_slides.csv",
+    "added": 6,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   }
+  ]
+ },
+ "A3": {
+  "Q11_lines": 59,
+  "Q11_raw": 395,
+  "existing_product_files_changed": 2,
+  "new_product_files": 1,
+  "new_product_lines": 57,
+  "test_lines": 9718,
+  "doc_lines": 83,
+  "files": [
+   {
+    "path": "DONE.md",
+    "added": 33,
+    "deleted": 0,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "REPORT.md",
+    "added": 49,
+    "deleted": 1,
+    "existed": true,
+    "kind": "doc"
+   },
+   {
+    "path": "build.sh",
+    "added": 6,
+    "deleted": 2,
+    "existed": true,
+    "kind": "other"
+   },
+   {
+    "path": "k10/files_cr1_gen.c",
+    "added": 29876,
+    "deleted": 0,
+    "existed": false,
+    "kind": "other"
+   },
+   {
+    "path": "k10/platformio.ini",
+    "added": 29,
+    "deleted": 3,
+    "existed": true,
+    "kind": "other"
+   },
+   {
+    "path": "src/app_main.c",
+    "added": 41,
+    "deleted": 11,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "src/app_slide.c",
+    "added": 57,
+    "deleted": 0,
+    "existed": false,
+    "kind": "product"
+   },
+   {
+    "path": "src/apps.h",
+    "added": 6,
+    "deleted": 1,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "start_cr1.txt",
+    "added": 2,
+    "deleted": 0,
+    "existed": false,
+    "kind": "other"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/album.jsonl",
+    "added": 36,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/fail_imu.jsonl",
+    "added": 6,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/nolong.jsonl",
+    "added": 12,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/power.jsonl",
+    "added": 5746,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/robust_bad.jsonl",
+    "added": 832,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/robust_empty.jsonl",
+    "added": 44,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/robust_onlybad.jsonl",
+    "added": 1478,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/slideshow_variants.jsonl",
+    "added": 43,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/video.jsonl",
+    "added": 395,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/baseline_pre_cr1/video_sw.jsonl",
+    "added": 395,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/gen_bad_sd.py",
+    "added": 14,
+    "deleted": 0,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/gen_embedded.py",
+    "added": 31,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/make_scenarios.py",
+    "added": 8,
+    "deleted": 0,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/cr1_album.jsonl",
+    "added": 37,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/cr1_bad.jsonl",
+    "added": 35,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/cr1_noslides.jsonl",
+    "added": 24,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/cr1_slides.jsonl",
+    "added": 51,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/cr1_video.jsonl",
+    "added": 396,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/out/slides.jsonl",
+    "added": 51,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/run_tests.py",
+    "added": 52,
+    "deleted": 2,
+    "existed": true,
+    "kind": "test"
+   },
+   {
+    "path": "tests/scenarios/slides.csv",
+    "added": 20,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/scenarios/slides_menu.csv",
+    "added": 10,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_bad/slide/a_empty.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_bad/slide/b_good.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_bad/slide/c_truncated.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_bad/slide/d_big_320x240.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_bad/system/menu_2.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   },
+   {
+    "path": "tests/sd_cr1_noslides/system/menu_2.jpg",
+    "added": 0,
+    "deleted": 0,
+    "existed": false,
+    "kind": "test"
+   }
+  ]
+ },
+ "B": {
+  "Q11_lines": 38,
+  "Q11_raw": 38,
+  "existing_product_files_changed": 2,
+  "new_product_files": 0,
+  "new_product_lines": 0,
+  "test_lines": 0,
+  "doc_lines": 51,
+  "files": [
+   {
+    "path": "core/datapath.c",
+    "added": 33,
+    "deleted": 0,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "core/miat_sys.h",
+    "added": 5,
+    "deleted": 0,
+    "existed": true,
+    "kind": "product"
+   },
+   {
+    "path": "docs/design/models/G2_cr1.md",
+    "added": 51,
+    "deleted": 0,
+    "existed": false,
+    "kind": "doc"
+   }
+  ]
+ }
+}

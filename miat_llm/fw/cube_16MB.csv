@@ -1,0 +1,7 @@
+# The gift cube (waveshare_obj): the program needs 1.5 MB of its 2; "art" holds the photos and the pictures.
+# art + 0x000000 photos (1 MB), 0x100000 base pictures, 0x210000 photos (960 KB), 0x300000 the other pictures (art3d/pack2.py: + 0x100000)
+# Name,   Type, SubType, Offset,   Size
+nvs,      data, nvs,     0x9000,   0x5000
+otadata,  data, ota,     0xe000,   0x2000
+app0,     app,  ota_0,   0x10000,  0x200000
+art,      data, 0x40,    0x210000, 0xDF0000

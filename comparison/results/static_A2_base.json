@@ -1,0 +1,185 @@
+{
+ "arm": "A2_base",
+ "root": "cmp/oracle/build/A2_base",
+ "loc": {
+  "c": 1287,
+  "vhdl": 286,
+  "total": 1573,
+  "tests": 1071,
+  "third_party_derived_c": 0
+ },
+ "Q9": {
+  "gcc_warnings": 0,
+  "cppcheck": 0,
+  "per_kloc": 0.0,
+  "gcc": [],
+  "cppcheck_list": [],
+  "cppcheck_version": "2.14.0",
+  "gcc_flags": "-O2 -Wall -Wextra -pthread"
+ },
+ "Q10": {
+  "functions": 80,
+  "ccn_gt15": 4,
+  "share": 0.05,
+  "score": 0.95,
+  "over15": [
+   [
+    "src/jpeg_dec.c",
+    "jpg_prepare",
+    65
+   ],
+   [
+    "src/video.c",
+    "next_frame",
+    19
+   ],
+   [
+    "src/jpeg_dec.c",
+    "mcu_load",
+    18
+   ],
+   [
+    "src/jpeg_dec.c",
+    "jpg_decomp",
+    17
+   ]
+  ],
+  "lizard": "1.26.1"
+ },
+ "files": {
+  "src/album.c": {
+   "nloc": 49,
+   "functions": 6,
+   "ccn_gt15": 0,
+   "max_ccn": 4,
+   "third_party_derived": false
+  },
+  "src/app_main.c": {
+   "nloc": 144,
+   "functions": 11,
+   "ccn_gt15": 0,
+   "max_ccn": 10,
+   "third_party_derived": false
+  },
+  "src/apps.h": {
+   "nloc": 15,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/display.c": {
+   "nloc": 113,
+   "functions": 9,
+   "ccn_gt15": 0,
+   "max_ccn": 7,
+   "third_party_derived": false
+  },
+  "src/display.h": {
+   "nloc": 12,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/gesture.c": {
+   "nloc": 36,
+   "functions": 4,
+   "ccn_gt15": 0,
+   "max_ccn": 7,
+   "third_party_derived": false
+  },
+  "src/gesture.h": {
+   "nloc": 15,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/jpeg_dec.c": {
+   "nloc": 405,
+   "functions": 15,
+   "ccn_gt15": 3,
+   "max_ccn": 65,
+   "third_party_derived": false
+  },
+  "src/jpeg_dec.h": {
+   "nloc": 41,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/pp_dev.c": {
+   "nloc": 69,
+   "functions": 10,
+   "ccn_gt15": 0,
+   "max_ccn": 6,
+   "third_party_derived": false
+  },
+  "src/pp_dev.h": {
+   "nloc": 14,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/pp_drv.c": {
+   "nloc": 77,
+   "functions": 7,
+   "ccn_gt15": 0,
+   "max_ccn": 12,
+   "third_party_derived": false
+  },
+  "src/pp_drv.h": {
+   "nloc": 18,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/pp_model.c": {
+   "nloc": 88,
+   "functions": 9,
+   "ccn_gt15": 0,
+   "max_ccn": 8,
+   "third_party_derived": false
+  },
+  "src/pp_model.h": {
+   "nloc": 10,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "src/video.c": {
+   "nloc": 181,
+   "functions": 9,
+   "ccn_gt15": 1,
+   "max_ccn": 19,
+   "third_party_derived": false
+  },
+  "vhdl/pixpipe_top.vhd": {
+   "nloc": 158
+  },
+  "vhdl/pp_pkg.vhd": {
+   "nloc": 95
+  },
+  "vhdl/pp_units.vhd": {
+   "nloc": 33
+  }
+ },
+ "excluded_identical": [],
+ "test_files": [
+  "vhdl/tb_pixpipe.vhd",
+  "tests/bench_split.c",
+  "tests/gen_corpus.py",
+  "tests/gen_vectors.c",
+  "tests/pp_null.c",
+  "tests/ram_report.py",
+  "tests/ref_hash.c",
+  "tests/ref_wrap.c",
+  "tests/run_scenarios.py",
+  "tests/test_decoder.c"
+ ]
+}

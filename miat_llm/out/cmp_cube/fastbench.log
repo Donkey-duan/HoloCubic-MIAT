@@ -1,0 +1,38 @@
+14:06:41 | ESP-ROM:esp32s3-20210327
+14:06:41 | Build:Mar 27 2021
+14:06:41 | rst:0x1 (POWERON),boot:0x2a (SPI_FAST_FLASH_BOOT)
+14:06:41 | SPIWP:0xee
+14:06:41 | mode:DIO, clock div:1
+14:06:41 | load:0x3fce3808,len:0x4bc
+14:06:41 | load:0x403c9700,len:0xbd8
+14:06:41 | load:0x403cc700,len:0x2a0c
+14:06:41 | entry 0x403c98d0
+14:06:41 | E (216) esp_core_dump_flash: No core dump partition found!
+14:06:41 | E (216) esp_core_dump_flash: No core dump partition found!
+14:06:42 | 
+14:06:42 | #### MIAT HoloCubic reconstruction - Waveshare ESP32-S3-LCD-1.3 ####
+14:06:42 | chip=ESP32-S3 rev=0 cores=2 cpu=240 MHz flash=16384 KB psram=0 KB sketch=1099184 B heap_free=217600 B
+14:06:42 | build: G5 = software decoder VIRTUAL_TIME=0
+14:06:43 |    2.342 s  [HAL] QMI8658 who_am_i=0x05 ok
+14:06:43 | E (2154) sdmmc_common: sdmmc_init_ocr: send_op_cond (1) returned 0x107
+14:06:43 | E (2154) vfs_fat_sdmmc: sdmmc_card_init failed (0x107).
+14:06:43 |    2.371 s  [HAL] storage: embedded flash
+14:06:43 |    2.779 s  [fast] build: huffman table 9 bits, code in flash
+14:06:43 |    2.779 s  [fast] random MCUs 3000: 0 differ; cycles per MCU vector 1961, C 17739
+14:06:43 |    2.868 s  [fast] /image/photo1.jpg: pictures 1, MCUs 225 (flat 0 %), MCUs that differ from TJpgDec 0
+14:06:44 |    2.868 s  [fast] /image/photo1.jpg: ms per picture at 240 MHz: TJpgDec 49.42, this 22.98 = header 0.09 + A52 14.37 + A53 6.68 + A54 1.83
+14:06:44 |    2.939 s  [fast] /image/photo2.jpg: pictures 1, MCUs 225 (flat 0 %), MCUs that differ from TJpgDec 0
+14:06:44 |    2.939 s  [fast] /image/photo2.jpg: ms per picture at 240 MHz: TJpgDec 39.61, this 15.86 = header 0.09 + A52 8.42 + A53 5.48 + A54 1.86
+14:06:44 |    3.036 s  [fast] /image/photo3.jpg: pictures 1, MCUs 225 (flat 0 %), MCUs that differ from TJpgDec 0
+14:06:44 |    3.036 s  [fast] /image/photo3.jpg: ms per picture at 240 MHz: TJpgDec 54.17, this 26.30 = header 0.09 + A52 17.47 + A53 6.89 + A54 1.85
+14:06:44 |    3.115 s  [fast] /image/photo4.jpg: pictures 1, MCUs 225 (flat 0 %), MCUs that differ from TJpgDec 0
+14:06:44 |    3.115 s  [fast] /image/photo4.jpg: ms per picture at 240 MHz: TJpgDec 44.16, this 19.28 = header 0.10 + A52 11.03 + A53 6.32 + A54 1.84
+14:06:44 |    3.199 s  [fast] /image/photo5.jpg: pictures 1, MCUs 225 (flat 0 %), MCUs that differ from TJpgDec 0
+14:06:44 |    3.200 s  [fast] /image/photo5.jpg: ms per picture at 240 MHz: TJpgDec 47.13, this 21.10 = header 0.09 + A52 12.92 + A53 6.23 + A54 1.86
+14:06:44 |    3.266 s  [fast] /image/photo6.jpg: pictures 1, MCUs 225 (flat 15 %), MCUs that differ from TJpgDec 0
+14:06:44 |    3.267 s  [fast] /image/photo6.jpg: ms per picture at 240 MHz: TJpgDec 37.92, this 13.66 = header 0.09 + A52 8.04 + A53 3.90 + A54 1.62
+14:06:45 |    4.839 s  [fast] /movie/butterfly_240x240_20fps.mjpeg: pictures 46, MCUs 10350 (flat 69 %), MCUs that differ from TJpgDec 0
+14:06:45 |    4.840 s  [fast] /movie/butterfly_240x240_20fps.mjpeg: ms per picture at 240 MHz: TJpgDec 26.21, this 3.78 = header 0.06 + A52 1.73 + A53 1.18 + A54 0.81
+14:06:52 |   11.319 s  [fast] /movie/dragon_240x240_20fps.mjpeg: pictures 199, MCUs 44775 (flat 85 %), MCUs that differ from TJpgDec 0
+14:06:52 |   11.320 s  [fast] /movie/dragon_240x240_20fps.mjpeg: ms per picture at 240 MHz: TJpgDec 25.52, this 2.97 = header 0.05 + A52 1.67 + A53 0.68 + A54 0.57
+14:06:52 |   11.340 s  [fast] done

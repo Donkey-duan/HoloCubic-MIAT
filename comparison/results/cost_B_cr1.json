@@ -1,0 +1,28 @@
+{
+ "session": "efd22e10-c7a4-487c-8b51-6b0ae91b4606.jsonl",
+ "window_utc": [
+  "2026-12-15T12:51:32Z",
+  "2026-12-15T13:00:36Z"
+ ],
+ "excluded_utc": [
+  [
+   "2026-12-15T12:51:45Z",
+   "2026-12-15T12:51:49Z"
+  ],
+  [
+   "2026-12-15T12:53:12Z",
+   "2026-12-15T12:56:36Z"
+  ]
+ ],
+ "turns": 23,
+ "tokens": 5287143,
+ "components": {
+  "input": 46,
+  "cache_read": 5228237,
+  "cache_write": 37732,
+  "output": 21128
+ },
+ "human_messages": 0,
+ "active_min": 5.4,
+ "wall_min": 5.6
+}

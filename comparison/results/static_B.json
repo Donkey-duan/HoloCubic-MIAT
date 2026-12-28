@@ -1,0 +1,171 @@
+{
+ "arm": "B",
+ "root": "work",
+ "loc": {
+  "c": 2125,
+  "vhdl": 298,
+  "total": 2423,
+  "tests": 797,
+  "third_party_derived_c": 1258
+ },
+ "Q9": {
+  "gcc_warnings": 0,
+  "cppcheck": 0,
+  "per_kloc": 0.0,
+  "gcc": [],
+  "cppcheck_list": [],
+  "cppcheck_version": "2.14.0",
+  "gcc_flags": "-O2 -Wall -Wextra -pthread"
+ },
+ "Q10": {
+  "functions": 72,
+  "ccn_gt15": 13,
+  "share": 0.1806,
+  "score": 0.8194,
+  "over15": [
+   [
+    "jpeg/tjpgd.c",
+    "jd_prepare",
+    64
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "mcu_output",
+    46
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "mcu_color",
+    45
+   ],
+   [
+    "core/grafcet.c",
+    "grafcet0",
+    37
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "huffext",
+    27
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "mcu_load",
+    25
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "jd_stage_entropy",
+    25
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "create_huffman_tbl",
+    23
+   ],
+   [
+    "core/grafcet.c",
+    "grafcet5",
+    22
+   ],
+   [
+    "core/grafcet.c",
+    "grafcet2",
+    21
+   ],
+   [
+    "core/grafcet.c",
+    "grafcet4",
+    18
+   ],
+   [
+    "core/grafcet.c",
+    "grafcet5",
+    18
+   ],
+   [
+    "jpeg/tjpgd.c",
+    "bitext",
+    17
+   ]
+  ],
+  "lizard": "1.26.1"
+ },
+ "files": {
+  "core/grafcet.c": {
+   "nloc": 206,
+   "functions": 15,
+   "ccn_gt15": 5,
+   "max_ccn": 37,
+   "third_party_derived": false
+  },
+  "core/datapath.c": {
+   "nloc": 473,
+   "functions": 29,
+   "ccn_gt15": 0,
+   "max_ccn": 10,
+   "third_party_derived": false
+  },
+  "core/hw_accel.c": {
+   "nloc": 75,
+   "functions": 9,
+   "ccn_gt15": 0,
+   "max_ccn": 6,
+   "third_party_derived": false
+  },
+  "core/miat_sys.h": {
+   "nloc": 94,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "core/hw_accel.h": {
+   "nloc": 19,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": false
+  },
+  "jpeg/tjpgd.c": {
+   "nloc": 1170,
+   "functions": 19,
+   "ccn_gt15": 8,
+   "max_ccn": 64,
+   "third_party_derived": true
+  },
+  "jpeg/tjpgd.h": {
+   "nloc": 88,
+   "functions": 0,
+   "ccn_gt15": 0,
+   "max_ccn": 0,
+   "third_party_derived": true
+  },
+  "vhdl/pp_pkg.vhd": {
+   "nloc": 82
+  },
+  "vhdl/pp_idct.vhd": {
+   "nloc": 73
+  },
+  "vhdl/pp_color.vhd": {
+   "nloc": 72
+  },
+  "vhdl/pixpipe_top.vhd": {
+   "nloc": 71
+  }
+ },
+ "excluded_identical": [
+  "jpeg\\tjpgdcnf.h"
+ ],
+ "test_files": [
+  "vhdl/tb_pixpipe.vhd",
+  "tests/test_a10.c",
+  "tests/test_cvid.c",
+  "tests/test_fx.c",
+  "tests/test_gift2_msg.c",
+  "tests/test_imusvc_synth.c",
+  "tests/test_text.c",
+  "tests/test_upload_slot.c",
+  "tests/test_web_route.c"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "build": "ok",
+ "checks": [
+  {
+   "id": "O1.1",
+   "req": "R2",
+   "pass": true,
+   "detail": "screen at 2 s: ('card', 0, 0)"
+  },
+  {
+   "id": "O1.2",
+   "req": "R2",
+   "pass": true,
+   "detail": "after a tilt left: ('card', 1, 0)"
+  },
+  {
+   "id": "O1.3",
+   "req": "R2",
+   "pass": true,
+   "detail": "after a tilt right: ('card', 0, 0)"
+  },
+  {
+   "id": "O2.1",
+   "req": "R1",
+   "pass": true,
+   "detail": "photos after one forward sample: 0, screen ('card', 0, 0)"
+  },
+  {
+   "id": "O2.2",
+   "req": "R1",
+   "pass": true,
+   "detail": "first photo ('photo', 0, 0) at 8454 ms"
+  },
+  {
+   "id": "O3.1",
+   "req": "R3",
+   "pass": true,
+   "detail": "photo 0 -> 5 after a tilt left"
+  },
+  {
+   "id": "O3.2",
+   "req": "R3",
+   "pass": true,
+   "detail": "after a tilt right: 0"
+  },
+  {
+   "id": "O3.3",
+   "req": "R3",
+   "pass": true,
+   "detail": "auto changes [13654, 16654, 19654], gaps [3000, 3000] ms, steps [1, 1, 1]"
+  },
+  {
+   "id": "O4.1",
+   "req": "R1",
+   "pass": true,
+   "detail": "menu card 0 at 21508 ms"
+  },
+  {
+   "id": "O5.1",
+   "req": "R4",
+   "pass": true,
+   "detail": "first video frame (('video', 0, 0), 25508)"
+  },
+  {
+   "id": "O5.2",
+   "req": "R4",
+   "pass": true,
+   "detail": "video 0: 46 of 46 frames, in order True, median interval 55 ms"
+  },
+  {
+   "id": "O5.3",
+   "req": "R4",
+   "pass": true,
+   "detail": "after the last frame of video 0: (('video', 1, 25), 29388)"
+  },
+  {
+   "id": "O5.4",
+   "req": "R4",
+   "pass": true,
+   "detail": "video 1 -> 0 after a tilt left"
+  },
+  {
+   "id": "O5.5",
+   "req": "R4",
+   "pass": true,
+   "detail": "video 0 -> 1 after a tilt right"
+  },
+  {
+   "id": "O6.1",
+   "req": "R5",
+   "pass": true,
+   "detail": "2047 of 2047 media frames equal the reference (532 single-colour frames left out)"
+  },
+  {
+   "id": "O7.1",
+   "req": "R6",
+   "pass": true,
+   "detail": "160 MHz at 94632 ms (video entered 4000..4700 ms)"
+  },
+  {
+   "id": "O7.2",
+   "req": "R6",
+   "pass": true,
+   "detail": "80 MHz at 124635 ms"
+  },
+  {
+   "id": "O7.3",
+   "req": "R6",
+   "pass": true,
+   "detail": "240 MHz at 130098 ms after the tilt at 130000"
+  },
+  {
+   "id": "O8.1",
+   "req": "R7",
+   "pass": true,
+   "detail": "corrupt files: exit 0, end True, hang False, menu after return ('card', 1, 0), card after a tilt ('card', 0, 0)"
+  },
+  {
+   "id": "O8.2",
+   "req": "R7",
+   "pass": true,
+   "detail": "empty folders: exit 0, end True, hang False, menu after return ('card', 0, 0), card after a tilt ('card', 1, 0)"
+  },
+  {
+   "id": "O8.3",
+   "req": "R7",
+   "pass": true,
+   "detail": "oversized frames: exit 0, end True, hang False, menu after return ('card', 1, 0), card after a tilt ('card', 0, 0)"
+  },
+  {
+   "id": "O8.4",
+   "req": "R7",
+   "pass": true,
+   "detail": "no EOI: exit 0, end True, hang False, menu after return ('card', 1, 0), card after a tilt ('card', 0, 0)"
+  },
+  {
+   "id": "O9.1",
+   "req": "R7",
+   "pass": true,
+   "detail": "exit 0, end True, hang False, frames after 2 s: 0 (with a working sensor: 187)"
+  },
+  {
+   "id": "O10.1",
+   "req": "R9",
+   "pass": true,
+   "detail": "mcus=1350 exact=1350 bad_px=0 maxclk=376 timeouts=0 (of 1350 MCUs)"
+  }
+ ],
+ "hang": 0,
+ "frames": {
+  "shown": 2047,
+  "match": 2047,
+  "uniform": 532
+ }
+}
