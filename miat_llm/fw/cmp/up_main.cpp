@@ -36,6 +36,9 @@ static void line(const char *fmt, ...)
 	Serial.printf("%8.3f s  %s\n", millis() / 1000.0, b);
 }
 
+#ifdef PANEL_CHECK
+#include "panel_check.h"
+#endif
 /* ---- films from memory ---- */
 MemSD::MemSD() : fs::FS(fs::FSImplPtr()) {}
 int g_movie_set;
@@ -250,6 +253,11 @@ void setup()
 	tft->setRotation(2);
 	tft->writecommand(0x36); tft->writedata(0x90);              /* the prism's mirror picture */
 	tft->fillScreen(TFT_BLACK);
+	/* The original starts the DMA at its first film. On this chip that moves the clock line once, and a panel that is always selected
+	 * takes it for a bit: everything after it was one bit off and the panel stayed black (12/29, read back with panel_check.h). So it is
+	 * started here, and the panel is let go and selected again once; the original's own call then finds it running. */
+	tft->initDMA();
+	digitalWrite(39, HIGH); delayMicroseconds(5); digitalWrite(39, LOW);
 	ledcWrite(1, 160);
 	const int id = qmi8658_init(47, 48, 0x6B);
 	tf.init();
@@ -281,6 +289,9 @@ void loop()
 			s_tilt = 1; s_mhz = 0; g_movie_set = 1;
 			media_app.app_init(&s_ctl);
 			s_last_frame_ms = millis(); s_mode = 'v';
+#ifdef PANEL_CHECK
+		} else if (b[0] == 'r') { s_mode = 0; delay(100); panel_check();
+#endif
 		} else if (b[0] == 'p') photos();
 		else if (b[0] == 'l' && sscanf(b + 1, "%d", &a1) == 1) { g_movie_set = a1; s_mode = 'l'; visits(); }
 	}

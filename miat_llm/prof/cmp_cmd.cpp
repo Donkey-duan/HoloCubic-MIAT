@@ -9,6 +9,9 @@
 #include "../core/miat_sys.h"
 #include "../hal/hal.h"
 #include "../fw/src/qmi8658.h"
+#ifdef PANEL_CHECK
+#include "../fw/cmp/panel_check.h"
+#endif
 void hal_sense_start(void);
 uint32_t hal_sense_stats(uint32_t *mean, uint32_t *lo, uint32_t *hi);
 extern "C" {
@@ -104,6 +107,9 @@ void cmp_wait(void)                                         /* returns when a pl
 void cmp_tick(void)
 {
 	static uint32_t last;
+#ifdef PANEL_CHECK
+	if (Serial.available() && Serial.read() == 'r') { delay(100); panel_check(); for (;;) delay(1000); }
+#endif
 	if (millis() - last < 5000) return;
 	last = millis();
 	uint32_t mean, lo, hi; const uint32_t n = hal_sense_stats(&mean, &lo, &hi);
